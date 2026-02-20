@@ -1,0 +1,21 @@
+[
+  {
+    "order_id": "O0001",
+    "username": "12",
+    "items": [
+      {
+        "product_id": "P1001",
+        "name": "USB-C Cable",
+        "qty": 30,
+        "unit_price": 9.99,
+        "line_total": 299.7
+      }
+    ],
+    "subtotal": 299.7,
+    "discount": 29.97,
+    "shipping_cost": 9.99,
+    "shipping_label": "Standard shipping",
+    "total": 279.72,
+    "timestamp": "2026-02-20 23:28:16"
+  }
+]

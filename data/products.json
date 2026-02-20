@@ -1,0 +1,50 @@
+[
+  {
+    "product_id": "P1001",
+    "name": "USB-C Cable",
+    "price": 9.99,
+    "stock": 12
+  },
+  {
+    "product_id": "P1002",
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "stock": 15
+  },
+  {
+    "product_id": "P1003",
+    "name": "Mechanical Keyboard",
+    "price": 79.99,
+    "stock": 10
+  },
+  {
+    "product_id": "P1004",
+    "name": "HD Webcam",
+    "price": 49.99,
+    "stock": 20
+  },
+  {
+    "product_id": "P1005",
+    "name": "Bluetooth Headphones",
+    "price": 34.99,
+    "stock": 25
+  },
+  {
+    "product_id": "P1006",
+    "name": "USB Hub (4-port)",
+    "price": 14.99,
+    "stock": 40
+  },
+  {
+    "product_id": "P1007",
+    "name": "XL Mouse Pad",
+    "price": 12.99,
+    "stock": 50
+  },
+  {
+    "product_id": "P1008",
+    "name": "Laptop Stand",
+    "price": 24.99,
+    "stock": 18
+  }
+]
